@@ -6,6 +6,158 @@
     font-family: 'Work Sans', sans-serif;
 }
 
+
+/*sobre*/
+
+body.no-scroll{
+
+    overflow:hidden;
+
+    height:100vh;
+}
+
+
+
+#pantalla-inicio{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    z-index:9999;
+
+    overflow:hidden;
+}
+
+/* puertas */
+
+.puerta{
+
+    position:absolute;
+
+    width:100%;
+    height:50vh;
+
+    
+    background-image:url("img/bg.png");
+    background-size:cover;
+
+    transition:
+        transform 2s ease,
+        opacity 2s ease;
+}
+
+/* arriba */
+
+.puerta-superior{
+
+    
+
+    top:0;
+
+    box-shadow:
+        0 10px 10px rgba(0,0,0,0.3);
+        z-index: 10001;
+}
+
+/* abajo */
+
+.puerta-inferior{
+    /*-webkit-transform: rotate(180deg);*/
+    bottom:0;
+
+    box-shadow:
+        0 -10px 30px rgba(0,0,0,0.3);
+
+        z-index: 10000;
+}
+
+
+
+/* contenido */
+
+.contenido-inicio{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:10002;
+}
+
+#pantalla-inicio.abrir .puerta-superior{
+
+    transform:translateY(-100%);
+
+    opacity:0;
+}
+
+#pantalla-inicio.abrir .puerta-inferior{
+
+    transform:translateY(100%);
+
+    opacity:0;
+}
+
+.sello{
+
+    width:140px;
+    height:140px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:22px;
+
+    font-family:serif;
+
+    letter-spacing:2px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    /* TEXTURA */
+    background-color: transparent;
+    background-image:url("img/sello.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    /* profundidad */
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.35);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+
+    font-family: "DM Serif Display", serif;    
+    font-family: "Monsieur La Doulaise", cursive;
+    font-family: "Pinyon Script", cursive;
+}
+
+/*sobre*/
 .contenedor-bg{
     width: 100%;
     height: 100vh;
@@ -712,7 +864,8 @@
     z-index: 10;
 }
 
-.cont5_4 button{
+.cont5_4 a{
+    text-decoration: none;
     font-family: "DM Serif Display", serif;
     padding: 10px 30px 10px 30px;
     border: 1px solid #e4a11b;

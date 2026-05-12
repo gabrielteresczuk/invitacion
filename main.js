@@ -1,3 +1,29 @@
+
+document.body.classList.add('no-scroll');
+
+const btn = document.getElementById('btnEntrar');
+
+const pantalla = document.getElementById('pantalla-inicio');
+
+btn.addEventListener('click',()=>{
+
+    pantalla.classList.add('abrir');
+    musica.play();
+    document.getElementById('btnEntrar').style.display='none';
+    document.body.classList.remove('no-scroll');
+
+        setTimeout(()=>{
+
+        pantalla.style.display='none';
+
+        //document.body.classList.remove('no-scroll');
+
+    },2000);
+
+});
+
+
+
 // FECHA OBJETIVO
 const fechaObjetivo = new Date("August 22, 2026 00:00:00").getTime();
 
@@ -70,3 +96,5 @@ elementos.forEach((elemento)=>{
     observer.observe(elemento);
 
 });
+
+
