@@ -98,3 +98,18 @@ elementos.forEach((elemento)=>{
 });
 
 
+const musica = document.getElementById('musica');
+
+document.addEventListener('visibilitychange',()=>{
+
+    if(document.hidden){
+
+        musica.pause();
+
+    }else{
+
+        musica.play();
+
+    }
+
+});
